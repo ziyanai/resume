@@ -17,7 +17,13 @@ author_profile: true
  - Plan and advertise interesting activities, including reading challenges, library seminars, and author visits, to generate provocative book-related questions to inspire students' critical thinking.
  - Help teachers include library resources in classroom activities so that the students can access pertinent materials catered to their academic needs.
  
+## Part-time Research Assistant
+<hr class="custom-hr">
+**Location:** Hong Kong Metropolitan University  
+**Period:** Jul 2024 – Dec 2024
 
+ - Compile data from several internet sources to back up research initiatives and raise the standard of academic output.
+ - Provide students with suggestions for revising their papers; help them improve the quality of the sentences in their academic articles; guide them in refining the framework and restructuring data. Additionally, refine the overall logical structure to reach a standard suitable for journal submission.
 
 ## Contract Assistant Project Officer 
 <hr class="custom-hr">
